@@ -60,7 +60,7 @@
     "postcss": "^8.5.15",
     "prettier": "^3.8.4",
     "prettier-plugin-tailwindcss": "^0.8.0",
-    "prisma": "^7.8.0",
+    "prisma": "^8.0.2",
     "shadcn": "^4.11.0",
     "tailwindcss": "^4.3.1",
     "typescript": "^6.0.3"
